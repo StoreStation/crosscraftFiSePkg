@@ -1,0 +1,29 @@
+{
+  "pkgver": 1,
+  "type": "app",
+  "name": "CrossCraft Server",
+  "author": "IridescentRose",
+  "description": "CrossCraft Server software for the PSP",
+  "tag": "app",
+  "link": "https://github.com/CrossCraft/",
+  "image": "githubusercontent:StoreStation/crosscraftFiSePkg/refs/heads/main/preview.jpg",
+  "version": "1.1.0",
+  "download": {
+    "remote": "github:CrossCraft/CrossCraft/releases/download/classic-server%2Fv1.1.0/server_psp.zip",
+    "compressed": true,
+    "targets": [
+      {
+        "file": "server_psp/CrossCraft-Server-PSP/EBOOT.PBP",
+        "target": "ms0:/PSP/GAME/CrossCraftServer/EBOOT.PBP"
+      },
+      {
+        "file": "server_psp/CrossCraft-Server-PSP/app.prx",
+        "target": "ms0:/PSP/GAME/CrossCraftServer/app.prx"
+      },
+      {
+        "file": "server_psp/CrossCraft-Server-PSP/app.elf",
+        "target": "ms0:/PSP/GAME/CrossCraftServer/app.elf"
+      }
+    ]
+  }
+}
